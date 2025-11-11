@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment Detail - ChumaGrandmaster Research Labs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-flask"></i>
+                <span>ChumaGrandmaster Labs</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#projects" class="nav-link">Projects</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="experiments.html" class="nav-link">Experiments</a>
+                <a href="lab-notes.html" class="nav-link">Lab Notes</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="experiment-detail">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="experiments.html"><i class="fas fa-arrow-left"></i> Back to Experiments</a>
+            </div>
+
+            <div class="experiment-header">
+                <div class="experiment-meta">
+                    <span class="status-badge" id="experimentStatus">Active</span>
+                    <span class="date" id="experimentDate">November 2025</span>
+                </div>
+                <h1 id="experimentTitle">Project Bio-Teflon: Phase 1</h1>
+                <p class="experiment-subtitle" id="experimentSubtitle">Material Preparation & Synthesis</p>
+                
+                <div class="experiment-tags" id="experimentTags">
+                    <span class="tag">Biomaterials</span>
+                    <span class="tag">Food Preservation</span>
+                    <span class="tag">Sustainability</span>
+                </div>
+            </div>
+
+            <div class="experiment-content">
+                <div class="content-sidebar">
+                    <div class="sidebar-section">
+                        <h3>Experiment Details</h3>
+                        <div class="detail-item">
+                            <strong>Duration:</strong>
+                            <span id="experimentDuration">4 weeks</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Materials:</strong>
+                            <span id="experimentMaterials">Local, Low-cost</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Category:</strong>
+                            <span id="experimentCategory">Biomaterials Research</span>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3>Quick Actions</h3>
+                        <button class="sidebar-btn" onclick="window.print()">
+                            <i class="fas fa-print"></i>
+                            Print Protocol
+                        </button>
+                        <button class="sidebar-btn" id="shareBtn">
+                            <i class="fas fa-share"></i>
+                            Share Experiment
+                        </button>
+                        <a href="lab-notes.html" class="sidebar-btn">
+                            <i class="fas fa-book"></i>
+                            View Lab Notes
+                        </a>
+                    </div>
+                </div>
+
+                <div class="content-main">
+                    <div class="content-section">
+                        <h2><i class="fas fa-file-alt"></i> Abstract</h2>
+                        <div id="experimentAbstract">
+                            <p>The following document outlines the experimental procedures for the synthesis of core components for "Project Bio-Teflon," an initiative to develop a novel, multi-faceted bio-coating to mitigate post-harvest fungal spoilage in soft fruits.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section safety-warning">
+                        <h2><i class="fas fa-exclamation-triangle"></i> Safety Precautions</h2>
+                        <div id="safetyPrecautions">
+                            <ul>
+                                <li>Personal Protective Equipment (PPE) including lab coats, gloves, and safety goggles MUST be worn at all times</li>
+                                <li>Sodium Hydroxide (NaOH) is a corrosive base. Handle with care and use in well-ventilated areas</li>
+                                <li>All glassware must be properly cleaned and sterilized before use</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="content-section" id="experimentProcedures">
+                        <!-- Procedures will be loaded dynamically -->
+                    </div>
+
+                    <div class="content-section">
+                        <h2><i class="fas fa-chart-line"></i> Results & Observations</h2>
+                        <div id="experimentResults">
+                            <p>Results and detailed observations will be updated as the experiment progresses.</p>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2><i class="fas fa-conclusion"></i> Conclusion</h2>
+                        <div id="experimentConclusion">
+                            <p>Upon successful completion of these procedures, the researcher will possess the core components required for subsequent experimental phases.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-flask"></i>
+                        ChumaGrandmaster Labs
+                    </div>
+                    <p>Innovating sustainable biotechnology solutions through local material research.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ChumaGrandmaster Research Labs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="api.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
